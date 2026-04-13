@@ -1,0 +1,15 @@
+{
+  "name": "redrocket-timesheet-sync",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sync Super Productivity tracked time to Red Rocket timesheet API",
+  "scripts": {
+    "build": "esbuild src/plugin.ts --bundle --format=iife --platform=browser --outfile=plugin.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@super-productivity/plugin-api": "file:../../plugin-api",
+    "esbuild": "^0.25.0",
+    "typescript": "~5.8.3"
+  }
+}

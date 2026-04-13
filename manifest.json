@@ -1,0 +1,22 @@
+{
+  "id": "redrocket-timesheet-sync",
+  "name": "Red Rocket Timesheet Sync",
+  "version": "1.0.0",
+  "manifestVersion": 1,
+  "minSupVersion": "14.0.0",
+  "description": "Posts tracked time from Super Productivity to the Red Rocket timesheet API when you complete a task or finish your day.",
+  "author": "Red Rocket Software",
+  "homepage": "https://timesheet.redrocket.software",
+  "icon": "icon.svg",
+  "permissions": [
+    "getTasks",
+    "getArchivedTasks",
+    "getAllProjects",
+    "getAllTags",
+    "getConfig",
+    "showSnack",
+    "persistDataSynced",
+    "loadSyncedData"
+  ],
+  "hooks": ["taskComplete", "finishDay"]
+}
